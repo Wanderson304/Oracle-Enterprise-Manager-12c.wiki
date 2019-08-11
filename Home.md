@@ -1,0 +1,3 @@
+**Oracle-Enterprise-Manager-12c**
+
+O Oracle Enterprise Manager (OEM) é um software com interface web que surgiu junto com a versão 9i do Oracle Database (2001), e que permite, em sua edição principal, gerenciar software e hardware produzidos pela Oracle Corporation (como por exemplo, o Oracle Database), e alguns sistemas não-Oracle. O OEM, em sua edição atualmente chamada "Cloud Control", é uma ferramenta bem completa e poderosa, que permite gerenciar praticamente todo o seu ambiente de TI (se ele for Oracle Compliance), começando pelo nível de hardware, passando pelo SO e Middleware, e chegando até o nível do Banco de Dados.
